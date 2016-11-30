@@ -1,4 +1,3 @@
-![Home](http://i64.tinypic.com/jzk13o.png)
 #Disclaimer
 _Every reasonable effort has been made to ensure the accuracy of all information at
 time of publication. However, information contained within does not represent a
@@ -26,6 +25,8 @@ source or shareware software or documentation and disclaims any and all liabilit
 damages resulting from use of said software or documentation.
 Companies, names, and data used in the examples herein are fictitious unless
 otherwise noted._
+                                                                           
+                                                                            ![Home](http://i64.tinypic.com/jzk13o.png)
 
 
 
