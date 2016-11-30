@@ -26,7 +26,6 @@ damages resulting from use of said software or documentation.
 Companies, names, and data used in the examples herein are fictitious unless
 otherwise noted._
                                                                            
-![Home](http://i64.tinypic.com/jzk13o.png)
 
 
 
