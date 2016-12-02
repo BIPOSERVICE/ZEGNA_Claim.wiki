@@ -1,5 +1,5 @@
 ##Welcome Screen
-The _Welcome_ screen contains information of important system events requiring your attention. It might be Company Notice or pending workflow need your approvals.
+The _Welcome_ screen contains information of important system events requiring your attention. It might be Company Notice or Pending Workflow need your approvals.
 
 ##Company Notice
 
