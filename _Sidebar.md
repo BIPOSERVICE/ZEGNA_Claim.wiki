@@ -1,6 +1,6 @@
 >>[[Home]]  
 [[Login]]  
-[[Main Manul]]  
+[[Main Menu]]  
 [[Claim]]  
 [[Workflow Status]]  
 [[Pending Approval]]  
