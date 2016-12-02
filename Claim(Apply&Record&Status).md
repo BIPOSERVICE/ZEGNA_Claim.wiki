@@ -31,6 +31,10 @@ Workflow has not been submitted. It is pending status waiting for submission.
 #####Pending Approval  
 Workflow has been submitted and waiting for approval. User can check this workflow is pending by which approval.
 
+#####Pending Cancellation
+
+User apply for cancellation after this workflow has completely approved.It is a pending status waiting for cancellation approval.
+
 #####Rejected  
 Workflow that has been submitted and rejected by approval.
 
