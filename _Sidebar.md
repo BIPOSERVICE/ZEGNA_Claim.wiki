@@ -3,6 +3,3 @@
 [[Main Menu]]  
 [[Claim(Apply&Record&Status)]]  
 [[Task List(Pending&History&Delegation)]]  
-[[Pending Approval]]  
-[[Approval History]]  
-[[Delegation]]  
