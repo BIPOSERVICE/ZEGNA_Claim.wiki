@@ -6,7 +6,7 @@ Workflows that are submitted and routed to you for further action will be listed
 ![Workflow Type](http://i65.tinypic.com/7312js.png)
 
 ###Workflow Type
-The drop-down list classifies the type of workflows requiring your attention.
+The drop-down list classifies the type of workflows requires your attention.
 
 
 ###Batch Approval
