@@ -1,7 +1,7 @@
 >>[[Home]]  
 [[Login]]  
 [[Main Menu]]  
-[[Claim(Apply/Record/Status)]]  
+[[Claim(Apply&Record&Status)]]  
 [[Task List(Pending/History/Delegation)]]  
 [[Pending Approval]]  
 [[Approval History]]  
