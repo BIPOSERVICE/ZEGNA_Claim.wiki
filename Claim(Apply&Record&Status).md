@@ -8,7 +8,7 @@ Cliam Status
 
 ![Claim](http://i63.tinypic.com/2vsht13.png)
 
-![Claim](http://i63.tinypic.com/241vakj.png)
+![Claim list](http://i63.tinypic.com/241vakj.png)
 
 ###Apply Claim
 
@@ -16,12 +16,12 @@ User can only see claim code which they are authorized.
 Click _Submit for Approval_ to apply claim.
 
 
-![Claim](http://i64.tinypic.com/153lhm0.png)
+![Apply Claim](http://i64.tinypic.com/153lhm0.png)
 
 
 ###Claim Record
 
-![Claim](http://i66.tinypic.com/2v30ak3.png)
+![Claim Record](http://i66.tinypic.com/2v30ak3.png)
 
 ####Approved  
 Workflow has completed all necessary approvals and is deemed as complete. All levels have been approved.
