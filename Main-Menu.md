@@ -13,7 +13,7 @@ The _Company Notice_ screen contains broadcast information that your system admi
 ##Task List
 ![Task List](http://i66.tinypic.com/2uqf7rr.png)
 
-The _Task List_ contains a collection of workflow related functions. See:
+The _Task List_ contains a collection of workflow related functions as below:
 >[[Pending Approval]]  
 [[Approval History]]  
 [[Delegation]]  
