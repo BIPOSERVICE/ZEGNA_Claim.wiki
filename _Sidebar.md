@@ -1,7 +1,7 @@
 >>[[Home]]  
 [[Login]]  
 [[Main Menu]]  
-[[Apply Claim)]]  
+[[Apply Claim]]  
 [[Workflow Status]]  
 [[Pending Approval]]  
 [[Approval History]]  
