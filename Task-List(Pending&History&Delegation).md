@@ -19,7 +19,7 @@ Workflows that are submitted and routed to you for further action will be listed
 The drop-down list classifies the type of workflows requires your attention.
 
 #####Batch Approval
-Batch approval is allowed if you click multiple checkbox or choose them all.
+You can approve one by one or batch approval. Batch approval is allowed if you click multiple checkbox or choose them all.
 
 ###Approval History
 
@@ -27,6 +27,17 @@ Workflows that you have approved will be listed here.
 
 ![Approval History](http://i64.tinypic.com/21b9fh5.png)
 
-####Workflow Type
+#####Workflow Type
 
 The drop-down list classfies the type of workflows which you have already approved.
+
+
+###Delegation
+
+Workflow approval can be delegated to another person when you use delegation function. 
+
+Please choose Delegatee, Fill inDalegate Start&End Date, Dalegate workflow accordingly.
+
+![Delegation](http://i67.tinypic.com/ogid0j.jpg)
+
+
