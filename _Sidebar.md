@@ -1,6 +1,6 @@
->>[[Home]]  
+>>[[Disclaimer]]  
 [[Login]]  
-[[Main Menu]]  
+[[Homepage]]  
 [[Claim]]  
 [[Workflow Status]]  
 [[Pending Approval]]  
