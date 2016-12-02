@@ -12,7 +12,6 @@ Cliam Status
 
 ###Apply Claim
 
-User can only see claim code which they are authorized.
 Click _Submit for Approval_ to apply claim.
 
 
@@ -23,21 +22,21 @@ Click _Submit for Approval_ to apply claim.
 
 ![Claim Record](http://i66.tinypic.com/2v30ak3.png)
 
-####Approved  
-Workflow has completed all necessary approvals and is deemed as complete. All levels have been approved.
+#####Approved  
+Workflow has completely approved.
 
-####Pending Submission
-Workflow has not been submitted.
+#####Pending Submission
+Workflow has not been submitted. It is pending status waiting for submission.
 
-####Pending Approval  
-Workflow has yet to complete all necessary approvals. One or more levels have yet to be approved.
+#####Pending Approval  
+Workflow has been submitted and waiting for approval. User can check this workflow is pending by which approval.
 
-####Rejected  
-Workflow that has been rejected. One level has rejected.
+#####Rejected  
+Workflow that has been submitted and rejected by approval.
 
-####Cancelled  
+#####Cancelled  
 Workflow that has been cancelled _after_ it has been approved previously.
 
-####Withdrawn
-Workflow that has been withdrawn _before_ it has been approved previously.
+#####Withdrawn
+Workflow that has been withdrawn _before_ it has been completely approved.
 
