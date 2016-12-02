@@ -21,4 +21,23 @@ Click _Submit for Approval_ to apply claim.
 
 ###Claim Record
 
+![Claim](http://i66.tinypic.com/2v30ak3.png)
+
+####Approved  
+Workflow has completed all necessary approvals and is deemed as complete. All levels have been approved.
+
+####Pending Submission
+Workflow has not been submitted.
+
+####Pending Approval  
+Workflow has yet to complete all necessary approvals. One or more levels have yet to be approved.
+
+####Rejected  
+Workflow that has been rejected. One level has rejected.
+
+####Cancelled  
+Workflow that has been cancelled _after_ it has been approved previously.
+
+####Withdrawn
+Workflow that has been withdrawn _before_ it has been approved previously.
 
